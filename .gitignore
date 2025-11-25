@@ -1,0 +1,9 @@
+IAG339
+g339
+.env
+*.env
+__pycache__
+__pycache__/
+*.py[code]
+*.pyo
+*.pyd
